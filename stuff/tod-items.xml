@@ -5,7 +5,7 @@
 		<name>ToD Items</name>
 		<description>Custom magic items and equipment.</description>
 		<author>B B</author>
-		<update version="1.0.10">
+		<update version="1.0.11">
 			<file name="tod-items.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/tod-items.xml" />
 		</update>
 	</info>
@@ -231,6 +231,37 @@
 		</setters>
 		<rules>
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
+		</rules>
+	</element>
+
+	<element name="Glass Wand" type="Magic Item" source="Laurence Stuff" id="ID_TOD_ITEM_GLASS_WAND">
+		<description>
+			<p><strong>Wand, uncommon</strong></p>
+			<p>While holding this wand, you can use an action to cast Shatter from it using your spell save DC without expending a spell slot. After the spell resolves, roll 1d10. On a 1, the wand shatters and is destroyed. Otherwise, you can use it again after you finish a long rest.</p>
+		</description>
+		<setters>
+			<set name="category">ToD Items</set>
+			<set name="type">Wand</set>
+			<set name="slot">onehand</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">false</set>
+			<set name="cost">0</set>
+			<set name="weight">0 lb.</set>
+		</setters>
+		<rules>
+			<grant type="Feat" id="ID_TOD_FEAT_GLASS_WAND" />
+		</rules>
+	</element>
+
+	<element name="Glass Wand" type="Feat" source="Laurence Stuff" id="ID_TOD_FEAT_GLASS_WAND">
+		<description>
+			<p>While holding this wand, you can use an action to cast Shatter from it using your spell save DC without expending a spell slot. After the spell resolves, roll 1d10. On a 1, the wand shatters and is destroyed. Otherwise, you can use it again after you finish a long rest.</p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest">
+			<description>Cast Shatter using your spell save DC without expending a spell slot. After the spell resolves, roll 1d10. On a 1, the wand shatters and is destroyed.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_SHATTER" />
 		</rules>
 	</element>
 </elements>
