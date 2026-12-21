@@ -5,8 +5,8 @@
 		<name>Custom Languages</name>
 		<description>Campaign-specific languages.</description>
 		<author>B B</author>
-		<update version="1.0.0">
-			<file name="custom-languages.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/custom-languages.xml" />
+		<update version="1.0.1">
+			<file name="cassalon-languages.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/cassalon-languages.xml" />
 		</update>
 	</info>
 
