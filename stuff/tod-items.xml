@@ -5,7 +5,7 @@
 		<name>ToD Items</name>
 		<description>Custom magic items and equipment.</description>
 		<author>B B</author>
-		<update version="1.0.9">
+		<update version="1.0.10">
 			<file name="tod-items.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/tod-items.xml" />
 		</update>
 	</info>
@@ -212,5 +212,25 @@
 		<sheet>
 			<description>While this plume is affixed to a bow, arrows fired from that bow deal an extra 1d8 lightning damage on a hit.</description>
 		</sheet>
+	</element>
+
+	<element name="Studded Leather of Alertness" type="Magic Item" source="Laurence Stuff" id="ID_TOD_ITEM_STUDDED_LEATHER_OF_ALERTNESS">
+		<description>
+			<p><strong>Armor (studded leather), uncommon</strong></p>
+			<p>While wearing this armor, you have advantage on initiative rolls.</p>
+		</description>
+		<setters>
+			<set name="keywords">studded, leather, initiative</set>
+			<set name="category">Magic Armor</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="type" addition="studded leather">Armor</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">false</set>
+			<set name="armor">Studded Leather</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
+		</rules>
 	</element>
 </elements>
