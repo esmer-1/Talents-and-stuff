@@ -1,16 +1,90 @@
-15.06.2026
->did all the stuff
-16.06.2026
->added talents for Ordel
->moved all talents to custom "talents" category of equipment
-17.06.2026
->added custom languages
-17.06.2026
->added custom spells
-21.12.2026
->added Gloves of the Fire Snake, Pale-Golden Wand, Band of Strength, Bolt Plume
->added Studded Leather of Alertness
->added Glass Wand
-22.12.2026
->moved Band of Strength and Bolt Plume to Wondrous Items and removed their duplicate feats
->grouped all seven magic items under ToD Items
+Laurence Stuff — Changelog
+==========================
+
+Versions refer to laurence-stuff.index. June entries group changes by day
+and show the final index version for that day.
+
+1.1.10 — 2026-12-22
+-------------------
+Changed
+- Grouped all seven magic items under Equipment > ToD Items. Band of
+  Strength, Bolt Plume and Studded Leather of Alertness now appear there.
+  Item IDs and effects stayed the same.
+
+1.1.9 — 2026-12-22
+------------------
+Fixed
+- Removed the duplicate feats for Band of Strength and Bolt Plume.
+  Both effects now belong to the items themselves.
+
+Changed
+- Moved both items to Wondrous Items before returning them to ToD Items
+  in 1.1.10.
+
+1.1.8 — 2026-12-21
+------------------
+Fixed
+- Corrected the Cassalon languages update link. It now points to
+  cassalon-languages.xml instead of custom-languages.xml.
+
+1.1.7 — 2026-12-21
+------------------
+Added
+- Glass Wand lets you cast Shatter once per long rest using your spell
+  save DC. After the spell resolves, roll 1d10. On a 1, the wand breaks.
+
+1.1.6 — 2026-12-21
+------------------
+Added
+- Studded Leather of Alertness grants advantage on initiative rolls
+  while worn and requires no attunement.
+
+1.1.5 — 2026-12-21
+------------------
+Added
+- Gloves of the Fire Snake grant 1 extra ki point and the Fangs of the
+  Fire Snake discipline while attuned.
+- Pale-Golden Wand has 6 charges, a range of 60 feet and two modes.
+  Roll 1d6 for Safety Mode or 1d4 for Overcharge. The DM resolves the
+  effect. The wand regains 1d6 charges at midnight. Overcharge spends
+  all 6 charges and prevents recharging for 1d6 days.
+- Band of Strength grants advantage on one Strength check per day.
+- Bolt Plume adds 1d8 lightning damage on a hit with an arrow fired
+  from the bow to which the plume is attached.
+
+1.1.4 — 2026-06-17
+------------------
+Added
+- Seven Cassalon languages: Ethelene, Zaquian, Vritian, Brycheinne,
+  Djuteaux, Azbaren and Thiraire.
+- Light Shield (+1 AC), Standard Shield (+2 AC) and Heavy Shield (+3 AC).
+- Twelve spell variants marked (Laurence): Friends, Light, Find Familiar,
+  Darkvision, Lesser Restoration, Counterspell, Dispel Magic, Elemental
+  Weapon, Greater Restoration, Teleportation Circle, Simulacrum and Teleport.
+
+Changed
+- Updated the index to load the spell variants from custom-spells-v2.xml.
+
+1.0.4 — 2026-06-16
+------------------
+Added
+- Ordel gained Mystic Defence and Steadying Presence.
+
+Changed
+- Moved all character talents to Equipment > Talents.
+- Revised Allynna's Wizardry Training and Arcane Vision descriptions.
+  Arcane Vision now shows its uses per long rest in the usage field.
+
+1.0.0 — 2026-06-15
+------------------
+Added
+- Created the shared Laurence Stuff index for Aurora Builder.
+- Added Bonus Health feats from +1 to +12 HP.
+- Added Society, Concentration and Spellpower with proficiency and
+  expertise options. Spellpower supports Intelligence, Wisdom or Charisma.
+- Added Illusionist's Gloves to ToD Items.
+- Rhani gained Bardsong and Warding Aria.
+- Allynna gained Wizardry Training and Arcane Vision.
+- Raka gained Resolute and Life Spell Adept.
+- Talien gained Tempered Flame Stance, Tempered Flame Maneuvers and
+  Deflect Blades, with Blistering Strike and Flame Wave as maneuver choices.
