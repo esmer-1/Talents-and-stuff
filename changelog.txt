@@ -13,3 +13,4 @@
 >added Glass Wand
 22.12.2026
 >moved Band of Strength and Bolt Plume to Wondrous Items and removed their duplicate feats
+>grouped all seven magic items under ToD Items

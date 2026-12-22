@@ -5,7 +5,7 @@
 		<name>ToD Items</name>
 		<description>Custom magic items and equipment.</description>
 		<author>B B</author>
-		<update version="1.0.12">
+		<update version="1.0.13">
 			<file name="tod-items.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/tod-items.xml" />
 		</update>
 	</info>
@@ -164,7 +164,7 @@
 			<p>Once per day, you can gain advantage on a Strength-based ability check.</p>
 		</description>
 		<setters>
-			<set name="category">Wondrous Items</set>
+			<set name="category">ToD Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="slot">misc</set>
 			<set name="rarity">Uncommon</set>
@@ -183,7 +183,7 @@
 			<p>While this plume is affixed to a bow, arrows fired from that bow deal an extra 1d8 lightning damage on a hit.</p>
 		</description>
 		<setters>
-			<set name="category">Wondrous Items</set>
+			<set name="category">ToD Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="slot">misc</set>
 			<set name="rarity">Uncommon</set>
@@ -203,7 +203,7 @@
 		</description>
 		<setters>
 			<set name="keywords">studded, leather, initiative</set>
-			<set name="category">Magic Armor</set>
+			<set name="category">ToD Items</set>
 			<set name="cost" currency="gp">0</set>
 			<set name="slot">body</set>
 			<set name="type" addition="studded leather">Armor</set>
