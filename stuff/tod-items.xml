@@ -5,7 +5,7 @@
 		<name>ToD Items</name>
 		<description>Custom magic items and equipment.</description>
 		<author>B B</author>
-		<update version="1.0.11">
+		<update version="1.0.12">
 			<file name="tod-items.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/tod-items.xml" />
 		</update>
 	</info>
@@ -164,7 +164,7 @@
 			<p>Once per day, you can gain advantage on a Strength-based ability check.</p>
 		</description>
 		<setters>
-			<set name="category">ToD Items</set>
+			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="slot">misc</set>
 			<set name="rarity">Uncommon</set>
@@ -172,15 +172,6 @@
 			<set name="cost">0</set>
 			<set name="weight">0 lb.</set>
 		</setters>
-		<rules>
-			<grant type="Feat" id="ID_TOD_FEAT_BAND_OF_STRENGTH" />
-		</rules>
-	</element>
-
-	<element name="Band of Strength" type="Feat" source="Laurence Stuff" id="ID_TOD_FEAT_BAND_OF_STRENGTH">
-		<description>
-			<p>Once per day, you can gain advantage on a Strength-based ability check.</p>
-		</description>
 		<sheet usage="1/Day">
 			<description>Once per day, you can gain advantage on a Strength-based ability check.</description>
 		</sheet>
@@ -192,7 +183,7 @@
 			<p>While this plume is affixed to a bow, arrows fired from that bow deal an extra 1d8 lightning damage on a hit.</p>
 		</description>
 		<setters>
-			<set name="category">ToD Items</set>
+			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="slot">misc</set>
 			<set name="rarity">Uncommon</set>
@@ -200,15 +191,6 @@
 			<set name="cost">0</set>
 			<set name="weight">0 lb.</set>
 		</setters>
-		<rules>
-			<grant type="Feat" id="ID_TOD_FEAT_BOLT_PLUME" />
-		</rules>
-	</element>
-
-	<element name="Bolt Plume" type="Feat" source="Laurence Stuff" id="ID_TOD_FEAT_BOLT_PLUME">
-		<description>
-			<p>While this plume is affixed to a bow, arrows fired from that bow deal an extra 1d8 lightning damage on a hit.</p>
-		</description>
 		<sheet>
 			<description>While this plume is affixed to a bow, arrows fired from that bow deal an extra 1d8 lightning damage on a hit.</description>
 		</sheet>
