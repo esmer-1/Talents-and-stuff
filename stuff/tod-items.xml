@@ -5,7 +5,7 @@
 		<name>ToD Items</name>
 		<description>Custom magic items and equipment.</description>
 		<author>B B</author>
-		<update version="1.0.13">
+		<update version="1.0.14">
 			<file name="tod-items.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/tod-items.xml" />
 		</update>
 	</info>
@@ -106,19 +106,12 @@
 			<set name="cost">0</set>
 			<set name="weight">0 lb.</set>
 		</setters>
-		<rules>
-			<stat name="ki:points" value="1" />
-			<grant type="Feat" id="ID_TOD_FEAT_GLOVES_OF_THE_FIRE_SNAKE" />
-		</rules>
-	</element>
-
-	<element name="Fangs of the Fire Snake" type="Feat" source="Laurence Stuff" id="ID_TOD_FEAT_GLOVES_OF_THE_FIRE_SNAKE">
-		<description>
-			<p>When you take the Attack action on your turn, you can spend 1 ki point to extend tendrils of flame from your fists and feet. For that action and the rest of the turn, your reach with unarmed strikes increases by 10 feet. On a hit, such a strike deals fire damage instead of bludgeoning damage. When you hit, you can spend 1 additional ki point to deal an extra 1d10 fire damage.</p>
-		</description>
 		<sheet>
 			<description>Gloves of the Fire Snake increase your maximum ki points by 1. When you take the Attack action on your turn, you can spend 1 ki point to extend tendrils of flame from your fists and feet. For that action and the rest of the turn, your reach with unarmed strikes increases by 10 feet. On a hit, such a strike deals fire damage instead of bludgeoning damage. When you hit, you can spend 1 additional ki point to deal an extra 1d10 fire damage.</description>
 		</sheet>
+		<rules>
+			<stat name="ki:points" value="1" />
+		</rules>
 	</element>
 
 	<element name="Pale-Golden Wand" type="Magic Item" source="Laurence Stuff" id="ID_TOD_ITEM_PALE_GOLDEN_WAND">
@@ -139,18 +132,6 @@
 			<set name="cost">0</set>
 			<set name="weight">0 lb.</set>
 		</setters>
-		<rules>
-			<grant type="Feat" id="ID_TOD_FEAT_PALE_GOLDEN_WAND" />
-		</rules>
-	</element>
-
-	<element name="Pale-Golden Wand" type="Feat" source="Laurence Stuff" id="ID_TOD_FEAT_PALE_GOLDEN_WAND">
-		<description>
-			<p>This pale-golden wand sparkles with tiny motes of light. Two switches control its modes.</p>
-			<p>This wand has 6 charges and regains 1d6 expended charges daily at midnight. Its effects have a range of 60 feet.</p>
-			<p><strong>Safety Mode.</strong> Roll a d6. The DM determines the effect using the Safety Mode table.</p>
-			<p><strong>Overcharge.</strong> Expend 6 charges and roll a d4. The DM determines the effect using the Overcharge table. The wand cannot regain charges for 1d6 days.</p>
-		</description>
 		<sheet usage="6 Charges">
 			<description>This wand has 6 charges and regains 1d6 expended charges daily at midnight. Its effects have a range of 60 feet. &#13;
 			Safety Mode: Roll a d6. The DM determines the effect using the Safety Mode table. &#13;
@@ -230,15 +211,6 @@
 			<set name="cost">0</set>
 			<set name="weight">0 lb.</set>
 		</setters>
-		<rules>
-			<grant type="Feat" id="ID_TOD_FEAT_GLASS_WAND" />
-		</rules>
-	</element>
-
-	<element name="Glass Wand" type="Feat" source="Laurence Stuff" id="ID_TOD_FEAT_GLASS_WAND">
-		<description>
-			<p>While holding this wand, you can use an action to cast Shatter from it using your spell save DC without expending a spell slot. After the spell resolves, roll 1d10. On a 1, the wand shatters and is destroyed. Otherwise, you can use it again after you finish a long rest.</p>
-		</description>
 		<sheet action="Action" usage="1/Long Rest">
 			<description>Cast Shatter using your spell save DC without expending a spell slot. After the spell resolves, roll 1d10. On a 1, the wand shatters and is destroyed.</description>
 		</sheet>

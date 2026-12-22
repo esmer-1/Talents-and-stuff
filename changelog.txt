@@ -4,6 +4,13 @@ Laurence Stuff — Changelog
 Versions refer to laurence-stuff.index. June entries group changes by day
 and show the final index version for that day.
 
+1.1.11 — 2026-12-22
+-------------------
+Fixed
+- Removed the extra feat entries for Glass Wand, Pale-Golden Wand and
+  Fangs of the Fire Snake. Their effects now belong to the items directly.
+  Glass Wand grants Shatter without an intermediate feat.
+
 1.1.10 — 2026-12-22
 -------------------
 Changed
