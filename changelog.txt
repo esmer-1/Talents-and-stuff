@@ -4,6 +4,13 @@ Laurence Stuff — Changelog
 Versions refer to laurence-stuff.index. June entries group changes by day
 and show the final index version for that day.
 
+1.1.14 — 2026-12-30
+-------------------
+Changed
+- Studded Leather of Alertness is a standalone ToD Items body-slot item
+  with its own 12 + Dex AC calculation and advantage on initiative.
+  Aurora may not recognise it as worn armor for features such as Defense.
+
 1.1.13 — 2026-12-30
 -------------------
 Changed

@@ -5,7 +5,7 @@
 		<name>ToD Items</name>
 		<description>Custom magic items and equipment.</description>
 		<author>B B</author>
-		<update version="1.0.16">
+		<update version="1.0.17">
 			<file name="tod-items.xml" url="https://raw.githubusercontent.com/esmer-1/Talents-and-stuff/refs/heads/main/stuff/tod-items.xml" />
 		</update>
 	</info>
@@ -177,11 +177,11 @@
 		</sheet>
 	</element>
 
-	<element name="Studded Leather of Alertness" type="Armor" source="Laurence Stuff" id="ID_TOD_ITEM_STUDDED_LEATHER_OF_ALERTNESS">
+	<element name="Studded Leather of Alertness" type="Magic Item" source="Laurence Stuff" id="ID_TOD_ITEM_STUDDED_LEATHER_OF_ALERTNESS">
 		<supports>ID_INTERNAL_ARMOR_GROUP_LIGHT</supports>
 		<description>
 			<p><strong>Armor (studded leather), uncommon (no attunement required)</strong></p>
-			<p>While wearing this armor, you have advantage on initiative rolls.</p>
+			<p>While wearing this armor, your base AC is 12 + your Dexterity modifier, and you have advantage on initiative rolls.</p>
 		</description>
 		<setters>
 			<set name="keywords">studded, leather, initiative</set>
@@ -189,12 +189,16 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="slot">body</set>
 			<set name="weight" lb="13">13 lb.</set>
-			<set name="armor">Light</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">false</set>
 			<set name="armorClass">12 + Dex modifier</set>
 			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_STUDDED_LEATHER</set>
 		</setters>
 		<rules>
-			<stat name="ac:armored:armor" value="12" />
+			<stat name="tod:alertness:ac" value="12" />
+			<stat name="tod:alertness:ac" value="dexterity:modifier" />
+			<stat name="ac:calculation" value="tod:alertness:ac" bonus="calculation" alt="Studded Leather of Alertness" />
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
 		</rules>
 	</element>
