@@ -4,6 +4,13 @@ Laurence Stuff — Changelog
 Versions refer to laurence-stuff.index. June entries group changes by day
 and show the final index version for that day.
 
+1.1.15 — 2026-12-30
+-------------------
+Changed
+- Studded Leather of Alertness now uses the same ToD Item classification
+  as Illusionist's Gloves. Removed the light armor group and armor-specific
+  setters. Kept its ID, body slot, weight, AC calculation and initiative grant.
+
 1.1.14 — 2026-12-30
 -------------------
 Changed
