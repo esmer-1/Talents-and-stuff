@@ -4,6 +4,12 @@ Laurence Stuff — Changelog
 Versions refer to laurence-stuff.index. June entries group changes by day
 and show the final index version for that day.
 
+1.1.12 — 2026-12-30
+-------------------
+Fixed
+- Studded Leather of Alertness now uses light armor rules (AC 12 + Dex).
+  It keeps its item ID, ToD Items category and advantage on initiative.
+
 1.1.11 — 2026-12-22
 -------------------
 Fixed
