@@ -4,6 +4,13 @@ Laurence Stuff — Changelog
 Versions refer to laurence-stuff.index. June entries group changes by day
 and show the final index version for that day.
 
+1.1.13 — 2026-12-30
+-------------------
+Changed
+- Moved rarity and attunement information for Studded Leather of Alertness
+  to its description to address grouping under Magic Armor. The item
+  uses the ToD Items category and retains its light armor rules.
+
 1.1.12 — 2026-12-30
 -------------------
 Fixed
