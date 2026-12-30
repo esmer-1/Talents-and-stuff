@@ -4,6 +4,13 @@ Laurence Stuff — Changelog
 Versions refer to laurence-stuff.index. June entries group changes by day
 and show the final index version for that day.
 
+1.1.16 — 2026-12-30
+-------------------
+Rollback
+- Restored the native Studded Leather of Alertness definition from 1.1.13
+  after a reported inventory crash. Aurora may list it as base armor.
+  Retained the original ID, 12 + Dex and advantage on initiative.
+
 1.1.15 — 2026-12-30
 -------------------
 Changed
